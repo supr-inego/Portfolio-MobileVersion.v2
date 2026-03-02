@@ -1,4 +1,37 @@
 {
-  "name": "mobile-portfolio",
-  "slug": "mobile-portfolio"
+  "expo": {
+    "name": "mobile-portfolio",
+    "slug": "mobile-portfolio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logotype.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "mobileportfolio",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.suprinego.mobileportfolio",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logotype.png",
+        "backgroundColor": "#0f1115"
+      }
+    },
+    "web": {
+      "favicon": "./assets/logotype.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a5d2db19-3e5f-4ff1-9d27-b692eb06f9fa"
+      }
+    }
+  }
 }
