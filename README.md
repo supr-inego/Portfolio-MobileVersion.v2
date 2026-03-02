@@ -98,11 +98,5 @@ This project is for personal portfolio and educational purposes.
 
 
 ---
-
-If you want, I can also:
-
-- Make it more **minimal**
-- Make it more **professional/recruiter-focused**
-- Add screenshots section
 - Add a live demo badge
 - Or make it visually styled with shields/badges 😄
