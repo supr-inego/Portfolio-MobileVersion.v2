@@ -78,6 +78,7 @@ app.json
 eas.json
 package.json
 tsconfig.json
+
 👨‍💻 Author
 
 Cyril Inego Dayak
@@ -98,5 +99,3 @@ This project is for personal portfolio and educational purposes.
 
 
 ---
-- Add a live demo badge
-- Or make it visually styled with shields/badges 😄
